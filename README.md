@@ -24,7 +24,7 @@ Lern-App für die Geografie-Prüfung (Asien 1 & Asien 2) – mit der **Original-
 
 ## Inhalt (aus den Original-Legenden)
 
-- **Asien 1:** 37 Länder, 31 Hauptstädte & wichtige Städte (mit Australien)
+- **Asien 1:** 38 Länder (inkl. Dubai als Nr. 37), 30 Hauptstädte & wichtige Städte (mit Australien)
 - **Asien 2:** 6 Grossräume, 13 Gewässer (Seen & Flüsse mit Verläufen), 10 Meeresteile, 11 Gebirge (mit Flächen)
 
 Die Ortspositionen wurden georeferenziert: Küstenlinien der Karte wurden per
