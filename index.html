@@ -3,38 +3,70 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Geografie-Lernkarte</title>
+<title>Geografie lernen – Asien</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
-    font-family: system-ui, -apple-system, sans-serif;
-    background: linear-gradient(160deg, #1e3a5f, #2c5f8a);
-    min-height: 100vh; display: flex; flex-direction: column;
-    align-items: center; justify-content: center; gap: 24px; padding: 20px;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: linear-gradient(160deg, #1e3a5f, #2c5f8a 60%, #3d7aa8);
+    min-height: 100dvh; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 26px; padding: 28px 18px;
+    color: #fff;
   }
-  h1 { color: white; font-size: 1.6rem; text-align: center; }
-  p { color: #bcd3ea; text-align: center; max-width: 480px; font-size: .9rem; }
-  .cards { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
+  h1 { font-size: 1.7rem; text-align: center; }
+  .sub { color: #bcd3ea; text-align: center; max-width: 520px; font-size: .92rem; line-height: 1.5; }
+  .cards { display: flex; gap: 18px; flex-wrap: wrap; justify-content: center; }
   a.card {
     display: flex; flex-direction: column; align-items: center; gap: 8px;
-    background: white; border-radius: 16px; padding: 28px 36px;
-    text-decoration: none; color: #1e3a5f; font-weight: 700; font-size: 1.1rem;
-    box-shadow: 0 8px 24px rgba(0,0,0,.25); transition: transform .15s, box-shadow .15s;
+    background: #fff; border-radius: 18px; padding: 26px 30px; width: 250px;
+    text-decoration: none; color: #1e3a5f; font-weight: 700; font-size: 1.08rem;
+    box-shadow: 0 10px 26px rgba(0,0,0,.28); transition: transform .15s, box-shadow .15s;
+    text-align: center;
   }
-  a.card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(0,0,0,.35); }
+  a.card:hover { transform: translateY(-5px); box-shadow: 0 16px 34px rgba(0,0,0,.36); }
   a.card .emoji { font-size: 2.6rem; }
-  a.card .small { font-size: .75rem; color: #888; font-weight: 400; }
+  a.card .small { font-size: .78rem; color: #6b7c8f; font-weight: 400; line-height: 1.45; }
+  a.card.mix { background: linear-gradient(135deg, #fff7e6, #ffe9c2); }
+  .features {
+    display: flex; gap: 14px; flex-wrap: wrap; justify-content: center;
+    max-width: 640px; margin-top: 4px;
+  }
+  .features span {
+    background: #ffffff1c; border: 1px solid #ffffff2e; border-radius: 20px;
+    padding: 6px 14px; font-size: .8rem; color: #dceaf7;
+  }
+  footer { color: #9db8d2; font-size: .75rem; text-align: center; margin-top: 8px; }
 </style>
 </head>
 <body>
-  <h1>🌍 Geografie-Lernkarte</h1>
-  <p>Mit Quiz, Zeichnen-Modus, Suche und Lern-Statistik:</p>
+  <h1>🌍 Geografie lernen: Asien & Australien</h1>
+  <p class="sub">Mit der Original-Karte aus dem Unterricht – gleiches Aussehen, gleiche Verzerrung.
+     Entdecken, Quizzen und Prüfung simulieren. Dein Fortschritt wird gespeichert.</p>
   <div class="cards">
-    <a class="card" href="asien.html">
-      <span class="emoji">🌏</span>
-      Asien &amp; Australien
-      <span class="small">107 Begriffe: Länder, Städte, Flüsse, Gebirge u.v.m.</span>
+    <a class="card" href="asien.html?set=asien1">
+      <span class="emoji">🏙️</span>
+      Asien 1
+      <span class="small">38 Länder · 31 Hauptstädte & wichtige Städte<br>mit Australien</span>
+    </a>
+    <a class="card" href="asien.html?set=asien2">
+      <span class="emoji">🏔️</span>
+      Asien 2
+      <span class="small">6 Grossräume · 13 Gewässer · 10 Meeresteile · 11 Gebirge</span>
+    </a>
+    <a class="card mix" href="asien.html?set=mix">
+      <span class="emoji">🎓</span>
+      Mix & Prüfung
+      <span class="small">Alle Kategorien gemischt<br>inkl. Prüfungsmodus mit 10 Fragen</span>
     </a>
   </div>
+  <div class="features">
+    <span>📍 Orte finden</span>
+    <span>❓ Namen raten</span>
+    <span>🎓 Prüfung</span>
+    <span>📊 Fortschritt</span>
+    <span>🔍 Suche</span>
+    <span>🏷️ Namen ein/aus</span>
+  </div>
+  <footer>Tipp: Auf dem Handy zum Startbildschirm hinzufügen – dann wie eine App nutzbar.</footer>
 </body>
 </html>
