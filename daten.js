@@ -229,6 +229,12 @@ const SETS = {
       "y": 373.7
      },
      {
+      "name": "Dubai",
+      "info": "Stadt in den Vereinigten Arabischen Emiraten (Legende: Nr. 37 bei den Ländern)",
+      "x": 168.7,
+      "y": 417.5
+     },
+     {
       "name": "Indonesien",
       "info": "Hauptstadt: Jakarta",
       "x": 574,
@@ -346,7 +352,7 @@ const SETS = {
       "y": 120.6
      },
      {
-      "name": "Nowosibirsk",
+      "name": "Novosibirsk",
       "info": "Stadt in Sibirien (Russland)",
       "x": 269.4,
       "y": 192.3
@@ -364,7 +370,7 @@ const SETS = {
       "y": 88.5
      },
      {
-      "name": "Sankt Petersburg",
+      "name": "St. Petersburg",
       "info": "Stadt in Russland",
       "x": 10,
       "y": 166,
@@ -417,12 +423,6 @@ const SETS = {
       "info": "Hauptstadt von Syrien",
       "x": 45.0,
       "y": 357.7
-     },
-     {
-      "name": "Dubai",
-      "info": "Stadt in den Vereinigen Arabischen Emiraten",
-      "x": 168.7,
-      "y": 417.5
      },
      {
       "name": "Jakarta",
@@ -631,8 +631,8 @@ const SETS = {
       ]
      },
      {
-      "name": "Wüste Thar",
-      "info": "Grosse indische Wüste, Grossraum (VI)",
+      "name": "Wüste Thar / Grosse indische Wüste",
+      "info": "Grossraum (VI)",
       "x": 258.5,
       "y": 403.7,
       "poly": [
@@ -782,7 +782,7 @@ const SETS = {
       ]
      },
      {
-      "name": "Huang He (Gelber Fluss)",
+      "name": "Huang He / Gelber Fluss",
       "info": "Fluss, 5464 km",
       "x": 460.1,
       "y": 323.5,
